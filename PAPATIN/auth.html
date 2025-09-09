@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>ACCESO</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1 class="titulo">🔐 Accede a Papatín</h1>
+  </header>
+
+  <main>
+    <section class="formulario">
+      <h2>Iniciar Sesión</h2>
+      <form onsubmit="return iniciarSesion()">
+        <input type="text" id="usuarioLogin" placeholder="Usuario" required><br>
+        <input type="password" id="claveLogin" placeholder="Contraseña" required><br>
+        <button type="submit">Iniciar Sesión</button>
+      </form>
+    </section>
+
+    <section class="formulario">
+      <h2>Registrarse</h2>
+      <form onsubmit="return registrarse()">
+        <input type="text" id="usuarioRegistro" placeholder="Nuevo usuario" required><br>
+        <input type="password" id="claveRegistro" placeholder="Nueva contraseña" required><br>
+        <button type="submit">Registrarse</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

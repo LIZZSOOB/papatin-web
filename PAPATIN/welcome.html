@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bienvenido a Papatín</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1 id="saludo" class="titulo"></h1>
+  </header>
+
+  <main>
+    <img src="papat.jpg" alt="Robot Papatín" class="robot">
+    <p>🎮 ¡Prepárate para cuidar a tu mascota robot! 🎮</p>
+    <button onclick="window.location.href='index.html'">Ir al Inicio</button>
+  </main>
+
+  <script>
+    const usuario = localStorage.getItem("usuarioPapatin");
+    const modo = localStorage.getItem("modoPapatin");
+    const saludo = document.getElementById("saludo");
+
+    if (usuario && modo) {
+      const accion = modo === "registro" ? "REGISTRO" : "INICIO DE SESIÓN";
+      saludo.textContent = `¡HOLA ${usuario.toUpperCase()}! ${accion} EXITOSO`;
+    } else {
+      // Redirigir si entran sin pasar por login/registro
+      window.location.href = "auth.html";
+    }
+  </script>
+</body>
+</html>
